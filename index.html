@@ -15,7 +15,7 @@
   .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
   header{border-bottom:1px solid var(--line);padding:18px 0}
   header .wrap{display:flex;justify-content:space-between;align-items:center}
-  .brand{font-weight:700;letter-spacing:.5px}
+  .brand{font-weight:700;letter-spacing:.5px;color:var(--fg);text-decoration:none}
   .brand span{color:var(--accent)}
   nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:14px}
   nav a:hover{color:var(--fg)}
@@ -48,7 +48,7 @@
 
 <header>
   <div class="wrap">
-    <div class="brand">YuanCao<span>&nbsp;Watch Faces</span></div>
+    <a class="brand" href="index.html">YuanCao<span>&nbsp;Watch Faces</span></a>
     <nav>
       <a href="#how">How it works</a>
       <a href="#faq">FAQ</a>
@@ -80,21 +80,28 @@
         Every face has its own checkout page. Open your face below, enter the 6-digit
         device code from its red watermark, and your personal activation code is emailed
         to you within minutes. (Face #0012 is on promo at $1.00.)</p>
-      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px">
-        <a href="buy-0002.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0002</a>
-        <a href="buy-0003.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0003</a>
-        <a href="buy-0004.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0004</a>
-        <a href="buy-0005.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0005</a>
-        <a href="buy-0006.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0006</a>
-        <a href="buy-0007.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0007</a>
-        <a href="buy-0008.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0008</a>
-        <a href="buy-0009.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0009</a>
-        <a href="buy-0010.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0010</a>
-        <a href="buy-0011.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0011</a>
-        <a href="buy-0012.html" style="padding:8px 14px;border:1px solid var(--accent);border-radius:8px;color:var(--accent);text-decoration:none;font-size:14px;font-weight:700;background:var(--bg)">#0012 · $1.00</a>
-        <a href="buy-0013.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0013</a>
-        <a href="buy-0014.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0014</a>
-        <a href="buy-0015.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0015</a>
+      <div style="margin:18px 0 14px;padding:14px 16px;border:2px solid var(--accent);border-radius:10px;
+           background:var(--bg);font-size:16px;font-weight:700;line-height:1.7">
+        On your watch and in <b style="color:var(--accent)">Connect IQ</b>, every face is named
+        <b style="color:var(--accent)">"YuanCao + number"</b> — e.g. <b style="color:var(--accent)">"YuanCao 0010"</b>.
+        Check the name of the face on <u>your</u> watch, then click the chip with the
+        <b style="color:var(--accent)">SAME number</b> below — that page is for your face.
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <a href="buy-0002.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0002 · YuanCao 0002</a>
+        <a href="buy-0003.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0003 · YuanCao 0003</a>
+        <a href="buy-0004.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0004 · YuanCao 0004</a>
+        <a href="buy-0005.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0005 · YuanCao 0005</a>
+        <a href="buy-0006.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0006 · YuanCao 0006</a>
+        <a href="buy-0007.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0007 · YuanCao 0007</a>
+        <a href="buy-0008.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0008 · YuanCao 0008</a>
+        <a href="buy-0009.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0009 · YuanCao 0009</a>
+        <a href="buy-0010.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0010 · YuanCao 0010</a>
+        <a href="buy-0011.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0011 · YuanCao 0011</a>
+        <a href="buy-0012.html" style="padding:8px 14px;border:1px solid var(--accent);border-radius:8px;color:var(--accent);text-decoration:none;font-size:14px;font-weight:700;background:var(--bg)">#0012 · YuanCao 0012 · $1.00</a>
+        <a href="buy-0013.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0013 · YuanCao 0013</a>
+        <a href="buy-0014.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0014 · YuanCao 0014</a>
+        <a href="buy-0015.html" style="padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--bg)">#0015 · YuanCao 0015</a>
       </div>
       <div style="margin-top:20px">
         <a href="buy.html" style="display:inline-block;padding:12px 26px;font-weight:700;

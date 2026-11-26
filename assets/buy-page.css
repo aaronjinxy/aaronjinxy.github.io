@@ -21,6 +21,9 @@ h2{font-size:17px;margin:22px 0 10px}
 .keynote{border:2px solid var(--accent);border-radius:10px;padding:14px 16px;margin-bottom:24px;
          font-size:14px;line-height:1.7;background:var(--bg2)}
 .keynote b{color:var(--accent)}
+/* Connect IQ 名称对应提醒（防买错表盘）：大字置于提示条首行 */
+.keynote .match{font-size:16px;font-weight:700;margin-bottom:10px;padding-bottom:10px;
+                border-bottom:1px solid var(--line)}
 .card{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:24px}
 label{display:block;font-weight:600;font-size:14px;margin:16px 0 8px}
 input[type=text]{
